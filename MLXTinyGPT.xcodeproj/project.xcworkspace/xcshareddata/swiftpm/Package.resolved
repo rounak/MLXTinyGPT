@@ -6,7 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ml-explore/mlx-swift",
       "state" : {
-        "revision" : "bd8666dad2651e8af9b430a821f22533705e9da0"
+        "revision" : "36d63a1fc386a551df14f5b67df1756dc17d2ebc",
+        "version" : "0.12.1"
       }
     },
     {
